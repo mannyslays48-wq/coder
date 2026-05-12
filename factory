@@ -1,0 +1,13 @@
+<html><body><pre>
+<span style="color: #E7671C;">float</span> grid[][] = <span style="color: #30987F;">new</span> <span style="color: #E7671C;">float</span>[1000][600];
+
+<span style="color: #30987F;">void</span> <span style="color: #006698;"><b>setup</b></span>(){
+&nbsp;&nbsp;<span style="color: #006698;">size</span>(1000, 600);
+&nbsp;&nbsp;<span style="color: #006698;">background</span>(10, 100, 200);
+}
+
+<span style="color: #30987F;">void</span> <span style="color: #006698;"><b>draw</b></span>(){
+&nbsp;&nbsp;
+}
+
+</pre></body></html>
